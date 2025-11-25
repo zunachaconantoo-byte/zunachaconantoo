@@ -1,0 +1,135 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+body {
+    background: linear-gradient(135deg, #ffe5b4, #b2d4ff);
+    padding: 40px;
+}
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: auto auto auto;
+    gap: 25px;
+}
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgb(0 0 0 / 10%);
+}
+
+.expenses h1 {
+    font-size: 55px;
+}
+.expenses .percent {
+    color: #e55c3d;
+    margin: 10px 0 20px;
+}
+.btn {
+    padding: 12px 18px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    background: #f7f7f7;
+    font-weight: 500;
+}
+.btn.white {
+    background: rgba(255,255,255,0.4);
+}
+.customer-box {
+    margin-top: 15px;
+    padding: 15px;
+    background: #f8f8f8;
+    border-radius: 12px;
+}
+.line {
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 0;
+}
+.blue { color: #467bff; }
+.orange { color: #e8863d; }
+.dropdown {
+    margin-top: 12px;
+    padding: 12px;
+    border-radius: 12px;
+    background: #fffaf3;
+}
+.chart .tabs {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+.chart .tabs span {
+    opacity: 0.5;
+}
+.chart .tabs .active {
+    opacity: 1;
+    font-weight: 600;
+}
+.circle {
+    margin: 25px auto;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 12px solid #ffd27a;
+    border-top-color: #4a4aff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.circle .money {
+    font-size: 26px;
+}
+.circle .label {
+    font-size: 13px;
+    opacity: 0.5;
+}
+.legend {
+    text-align: center;
+    margin-top: 10px;
+}
+.dot {
+    width: 10px; height: 10px;
+    border-radius: 50%;
+    display: inline-block;
+}
+.spent { background: #4a4aff; }
+.ref { background: #ff9a32; }
+.file-row {
+    margin-top: 12px;
+    display: grid;
+    grid-template-columns: 30px 1fr 100px 130px;
+    align-items: center;
+    gap: 10px;
+    background: #ffffffb5;
+    padding: 12px;
+    border-radius: 12px;
+}
+.tag {
+    padding: 6px 10px;
+    border-radius: 10px;
+    font-size: 12px;
+}
+.yellow { background: #ffe7b3; color: #b46a00; }
+.blue { background: #d8e3ff; color: #3552d4; }
+.overview {
+    background: #5a63f0;
+    color: white;
+}
+.overview-item {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+.overview-item .value {
+    font-size: 20px;
+    font-weight: bold;
+}
+.arrow.up {
+    color: #93ffb1;
+}
